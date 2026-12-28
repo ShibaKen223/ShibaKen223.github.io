@@ -148,6 +148,10 @@
     <h4><span class="zh">獎學金</span><span class="en">Scholarships</span></h4>
     <div class="row">
       <time>2026</time>
+      <div><h3><span class="zh">元大優秀人才獎學金</span><span class="en">Yuanta Scholarship for Outstanding Talent</span></h3></div>
+    </div>
+    <div class="row">
+      <time>2026</time>
       <div><h3><span class="zh">凱基薪傳 100 獎學金</span><span class="en">KGI “Legacy 100” Scholarship</span></h3></div>
     </div>
     <div class="row">
@@ -159,12 +163,29 @@
   <section id="portfolio">
     <h2><span class="zh">作品集</span><span class="en">Portfolio</span></h2>
     <div class="works">
+      <article class="lead">
+        <img src="kong.webp" width="1024" height="559" alt="">
+        <div>
+          <h3><span class="zh">KONG 語音輸入</span><span class="en">KONG Voice Typing</span></h3>
+          <p class="zh">Windows 上的繁體中文語音輸入。連按兩下右 Ctrl、講一句話，約 2 秒後，去掉贅字、整理好的文字就貼進游標。也能錄下整場會議，結束後產出摘要、決議和待辦事項。語音辨識全在自己的電腦上執行，聲音不會上傳。</p>
+          <p class="en">Traditional Chinese voice typing for Windows. Double-tap right Ctrl, speak, and about 2 seconds later clean written text lands at your cursor. It also records whole meetings and writes up the summary, decisions and to-dos. Speech recognition runs on your own computer, so audio is never uploaded.</p>
+          <p class="tech">Python, SenseVoice, Whisper, Claude Code, GitHub Actions</p>
+          <a href="https://github.com/ShibaKen223/kong" target="_blank" rel="noopener"><span class="zh">看程式碼與下載</span><span class="en">View code and download</span></a>
+        </div>
+      </article>
       <article>
         <h3><span class="zh">AI 文獻研究助理</span><span class="en">AI Literature Research Agent</span></h3>
         <p class="zh">輸入關鍵字，同時搜尋 Semantic Scholar、OpenAlex 與 arXiv，再由 Claude 剔除離題論文，整理出研究趨勢與缺口。20–30 篇論文約 1–2 分鐘產出報告。</p>
         <p class="en">Searches Semantic Scholar, OpenAlex and arXiv from one keyword, then uses Claude to drop off-topic papers and summarize trends and gaps. A report on 20–30 papers takes 1–2 minutes.</p>
         <p class="tech">Python, Claude API, FastAPI, Next.js</p>
         <a href="https://github.com/ShibaKen223/research-agent" target="_blank" rel="noopener"><span class="zh">看程式碼</span><span class="en">View code</span></a>
+      </article>
+      <article>
+        <h3><span class="zh">台股投資決策輔助系統</span><span class="en">Taiwan Stock Decision Dashboard</span></h3>
+        <p class="zh">每天收盤後抓行情，依事先寫好的規則提示停損停利。另有模擬倉，用虛擬資金跑波段策略，計入手續費和交易稅，並記下每筆進出場的理由。不連接券商，買賣由人決定。</p>
+        <p class="en">Pulls closing prices each day and flags stop-loss and take-profit signals from rules set in advance. A paper-trading account runs a swing strategy with fees and tax included and logs the reason for every trade. No broker connection: a person makes the call.</p>
+        <p class="tech">Python, Flask, GitHub Actions</p>
+        <a href="https://github.com/ShibaKen223/Investment-Project" target="_blank" rel="noopener"><span class="zh">看程式碼</span><span class="en">View code</span></a>
       </article>
       <article>
         <h3><span class="zh">個人支出分析儀表板</span><span class="en">Personal Spend Analytics Dashboard</span></h3>

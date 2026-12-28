@@ -108,14 +108,20 @@ ul { padding-left: 20px; margin-top: 6px; }
 li + li { margin-top: 4px; }
 li::marker { color: var(--accent); }
 
-.works { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+.works { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 article { display: flex; flex-direction: column; gap: 10px; padding: 22px; border-radius: 10px; background: var(--tint); }
 article .tech { margin-top: auto; font-size: 14px; color: var(--muted); }
 article a { align-self: flex-start; padding: 8px 0; color: var(--accent); font-weight: 600; text-underline-offset: 4px; }
 
+.lead { grid-column: 1 / -1; flex-direction: row; gap: 0; padding: 0; overflow: hidden; }
+.lead img { width: 42%; height: auto; object-fit: cover; }
+.lead div { flex: 1; display: flex; flex-direction: column; gap: 10px; padding: 22px 24px; }
+
 dl { display: grid; grid-template-columns: 172px 1fr; gap: 10px 20px; }
 dt { color: var(--muted); }
 footer { padding: 14px 0 20px; text-align: center; font-size: 14px; color: var(--muted); }
+
+@media (max-width: 1160px) { .works { grid-template-columns: 1fr; } }
 
 /* 平板與手機：側欄變成頁首，選單固定在上方可左右滑 */
 @media (max-width: 860px) {
@@ -128,6 +134,8 @@ footer { padding: 14px 0 20px; text-align: center; font-size: 14px; color: var(-
   section { padding: 24px 20px; margin-bottom: 16px; }
 }
 @media (max-width: 560px) {
+  .lead { flex-direction: column; }
+  .lead img { width: 100%; }
   .row, dl { grid-template-columns: 1fr; gap: 2px; }
   dd + dt { margin-top: 12px; }
 }
